@@ -949,7 +949,7 @@ dev = [
     { name = "prek", specifier = ">=0.5.3" },
     { name = "pytest", specifier = ">=9" },
     { name = "ruff", specifier = ">=0.17" },
-    { name = "ty", specifier = ">=0.0.99" },
+    { name = "ty", specifier = ">=0.0.115" },
 ]
 lint-format = [
     { name = "flake8-carrot", marker = "python_full_version >= '3.14'", specifier = ">=0.1.2" },
@@ -961,7 +961,7 @@ pre-commit = [{ name = "prek", specifier = ">=0.5.3" }]
 test = [{ name = "pytest", specifier = ">=9" }]
 type-check = [
     { name = "mypy", specifier = ">=2.4" },
-    { name = "ty", specifier = ">=0.0.99" },
+    { name = "ty", specifier = ">=0.0.115" },
 ]
 
 [[package]]
