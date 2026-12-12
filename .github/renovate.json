@@ -12,16 +12,5 @@
     ],
     "git-submodules": {
         "enabled": true
-    },
-    "packageRules": [
-        {
-            "matchPackageNames": [
-                "ty"
-            ],
-            "patch": {
-                "enabled": false
-            },
-            "rangeStrategy": "bump"
-        }
-    ]
+    }
 }
